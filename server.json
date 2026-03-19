@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Aguantar/clickhouse-mcp-server",
+  "description": "DataOps-focused ClickHouse MCP server with query optimization advisor, pipeline latency analysis, data quality monitoring, and slow query diagnosis",
+  "repository": {
+    "url": "https://github.com/Aguantar/clickhouse-mcp-server",
+    "source": "github"
+  },
+  "version_detail": {
+    "version": "0.1.0"
+  },
+  "packages": [
+    {
+      "registry_type": "pypi",
+      "name": "clickhouse-mcp-server",
+      "version": "0.1.0"
+    }
+  ],
+  "tools": [
+    {"name": "ch_query", "description": "Execute read-only SQL with automatic partition pruning warnings"},
+    {"name": "ch_explain_query", "description": "EXPLAIN-based query analysis with optimization suggestions"},
+    {"name": "ch_table_schema", "description": "Comprehensive table metadata: columns, keys, partitions, samples"},
+    {"name": "ch_pipeline_latency", "description": "CDC pipeline per-segment latency analysis (p50/p95/p99)"},
+    {"name": "ch_data_quality", "description": "Data quality checks: nulls, duplicates, gaps, market coverage"},
+    {"name": "ch_slow_queries", "description": "Slow query detection with root cause diagnosis"},
+    {"name": "ch_disk_usage", "description": "Disk usage analysis with TTL and optimization recommendations"},
+    {"name": "ch_list_tables", "description": "Table catalog with built-in descriptions"}
+  ],
+  "remotes": [
+    {
+      "transport_type": "stdio",
+      "command": "clickhouse-mcp-server"
+    }
+  ]
+}
