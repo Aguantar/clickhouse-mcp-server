@@ -29,7 +29,7 @@ All queries are read-only. DDL/DML operations are blocked at the SQL validation 
 ## Installation
 
 ```bash
-pip install clickhouse-mcp-server
+pip install clickhouse-dataops-mcp
 ```
 
 ## Usage with Claude Code

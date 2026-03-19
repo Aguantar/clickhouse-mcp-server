@@ -12,7 +12,7 @@
   "packages": [
     {
       "registry_type": "pypi",
-      "name": "clickhouse-mcp-server",
+      "name": "clickhouse-dataops-mcp",
       "version": "0.1.0"
     }
   ],

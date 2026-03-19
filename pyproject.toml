@@ -3,11 +3,11 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "clickhouse-mcp-server"
+name = "clickhouse-dataops-mcp"
 version = "0.1.0"
 description = "A DataOps-focused MCP server for ClickHouse with query optimization, pipeline latency analysis, and data quality monitoring"
 readme = "README.md"
-license = "MIT"
+license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
     { name = "Junsu Lee", email = "aguantar@users.noreply.github.com" },
@@ -46,3 +46,8 @@ clickhouse-mcp-server = "clickhouse_mcp.server:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/clickhouse_mcp"]
+
+[tool.hatch.build.targets.wheel.shared-data]
+
+[tool.hatch.metadata]
+license-files = []
