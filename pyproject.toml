@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "clickhouse-dataops-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "A DataOps-focused MCP server for ClickHouse with query optimization, pipeline latency analysis, and data quality monitoring"
 readme = "README.md"
 license = {text = "MIT"}

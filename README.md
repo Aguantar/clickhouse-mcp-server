@@ -1,4 +1,6 @@
-# clickhouse-mcp-server
+# clickhouse-dataops-mcp
+
+mcp-name: io.github.Aguantar/clickhouse-dataops-mcp
 
 A DataOps-focused MCP server for ClickHouse with query optimization, pipeline latency analysis, and data quality monitoring.
 
